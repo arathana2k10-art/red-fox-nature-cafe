@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Fox Nature Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="home">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Red Fox Nature Cafe home">
+                <img src="images/Red_Fox_Logo.png" alt="Red Fox Nature Cafe logo">
+                <span>Red Fox Nature Cafe</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <p class="eyebrow">Nature cafe and family space</p>
+                    <h1 id="hero-title">Relax, Refresh, Reconnect With Nature</h1>
+                    <p>A cozy nature-inspired cafe for food, family, and calm moments.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#menu">View Menu</a>
+                        <a class="button button-secondary" href="#contact">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="section-inner two-column">
+                <div>
+                    <p class="eyebrow">About our cafe</p>
+                    <h2 id="about-title">About Us</h2>
+                    <p>Red Fox Nature Cafe is a warm, family-friendly cafe inspired by peaceful gardens and outdoor adventures. Guests can enjoy fresh food, tasty drinks, and a relaxing environment made for calm moments with friends and family.</p>
+                    <p>Our cafe combines comfort food with nature-themed activities, making it a welcoming place for children, parents, students, and anyone who wants a quiet break.</p>
+                </div>
+                <article class="about-card">
+                    <img src="images/image_1.png" alt="A cozy cafe food display at Red Fox Nature Cafe">
+                    <div>
+                        <h3>Comfort Food in a Calm Setting</h3>
+                        <p>Fresh meals, soft colors, and friendly service help every visit feel easy and enjoyable.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="why-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Why visit us</p>
+                    <h2 id="why-title">Why Choose Us</h2>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <span class="card-icon" aria-hidden="true">🌿</span>
+                        <h3>Nature-Friendly Environment</h3>
+                        <p>A peaceful cafe theme with greenery, soft textures, and relaxing spaces.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="card-icon" aria-hidden="true">🥗</span>
+                        <h3>Fresh Food & Drinks</h3>
+                        <p>Simple meals, desserts, coffee, tea, smoothies, and refreshing beverages.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="card-icon" aria-hidden="true">👨‍👩‍👧</span>
+                        <h3>Family-Friendly Place</h3>
+                        <p>A comfortable place for children, parents, and friends to gather together.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="card-icon" aria-hidden="true">☕</span>
+                        <h3>Relaxing Cafe Experience</h3>
+                        <p>Enjoy warm service, cozy seating, and a slower pace away from busy days.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Fresh favourites</p>
+                    <h2 id="menu-title">Menu</h2>
+                    <p>Choose from breakfast meals, cafe lunches, desserts, and cool drinks.</p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <img src="images/Golden-Syrup-Waffles.jpg" alt="Breakfast waffles and fruit">
+                        <div class="menu-card-body">
+                            <span class="menu-category">Breakfast</span>
+                            <h3>Waffles with Golden Syrup</h3>
+                            <p>Warm waffles served with syrup and fresh fruit.</p>
+                            <div class="price-row">
+                                <strong>$8.90</strong>
+                                <button type="button">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/Grilled-Cheese-Sandwich.jpg" alt="Grilled cheese sandwich lunch plate">
+                        <div class="menu-card-body">
+                            <span class="menu-category">Lunch</span>
+                            <h3>Grilled Cheese Sandwich</h3>
+                            <p>Crispy toasted bread with melted cheese and a small salad.</p>
+                            <div class="price-row">
+                                <strong>$9.50</strong>
+                                <button type="button">Order Now</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/Chicken-Soup-and-Garlic-Bread.png" alt="Family dinner with chicken soup and bread">
+                        <div class="menu-card-body">
+                            <span class="menu-category">Dinner</span>
+                            <h3>Chicken Soup & Garlic Bread</h3>
+                            <p>A warm bowl of soup served with crisp garlic bread.</p>
+                            <div class="price-row">
+                                <strong>$10.90</strong>
+                                <button type="button">Order Now</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img src="images/Chocolate-Croissant.png" alt="Chocolate croissant dessert">
+                        <div class="menu-card-body">
+                            <span class="menu-category">Desserts</span>
+                            <h3>Chocolate Croissant</h3>
+                            <p>Flaky pastry filled with smooth chocolate.</p>
+                            <div class="price-row">
+                                <strong>$5.50</strong>
+                                <button type="button">Order Now</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/Very-Berry-Smoothie.jpg" alt="Berry smoothie beverage">
+                        <div class="menu-card-body">
+                            <span class="menu-category">Beverages</span>
+                            <h3>Very Berry Smoothie</h3>
+                            <p>A cool berry smoothie blended for a refreshing cafe treat.</p>
+                            <div class="price-row">
+                                <strong>$6.90</strong>
+                                <button type="button">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/Original-Lays.png" alt="Original lays chips">
+                        <div class="menu-card-body">
+                            <span class="menu-category">Snacks</span>
+                            <h3>Original Lay's Chips</h3>
+                            <p>A classic-styled potato chips with a tinge of salt.</p>
+                            <div class="price-row">
+                                <strong>$4.25</strong>
+                                <button type="button">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery" aria-labelledby="gallery-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Cafe moments</p>
+                    <h2 id="gallery-title">Gallery</h2>
+                </div>
+                <div class="gallery-grid">
+                    <figure>
+                        <img src="images/image_1.png" alt="Cafe meal and nature table setting">
+                        <figcaption>Fresh cafe meals</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/image_2.png" alt="Sweet breakfast and drinks at Red Fox Nature Cafe">
+                        <figcaption>Breakfast favourites</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/image_3.png" alt="Dessert selection at Red Fox Nature Cafe">
+                        <figcaption>Sweet desserts</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/image_4.png" alt="Family-friendly cafe food and drinks">
+                        <figcaption>Family cafe day</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section events-section" id="events" aria-labelledby="events-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Activities</p>
+                    <h2 id="events-title">Events & Activities</h2>
+                </div>
+                <div class="event-grid">
+                    <article class="event-card">
+                        <span class="card-icon" aria-hidden="true">🦜</span>
+                        <h3>Bird Paradise Activity</h3>
+                        <p>A cafe day with a learning activity inspired by birds and nature.</p>
+                        <p class="event-date">Coming Soon</p>
+                    </article>
+                    <article class="event-card">
+                        <span class="card-icon" aria-hidden="true">🍽️</span>
+                        <h3>Weekend Family Cafe Day</h3>
+                        <p>Enjoy family meals, simple games, and a calm weekend cafe setting.</p>
+                        <p class="event-date">Every Saturday</p>
+                    </article>
+                    <article class="event-card">
+                        <span class="card-icon" aria-hidden="true">📚</span>
+                        <h3>Nature Learning Session</h3>
+                        <p>A short school-friendly session about plants, food, and caring for nature.</p>
+                        <p class="event-date">Coming Soon</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reviews-section" id="reviews" aria-labelledby="reviews-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Guest feedback</p>
+                    <h2 id="reviews-title">Reviews</h2>
+                </div>
+                <div class="review-grid">
+                    <article class="review-card">
+                        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p>“A peaceful cafe with tasty food and a relaxing atmosphere.”</p>
+                        <h3>Amelia Tan</h3>
+                    </article>
+                    <article class="review-card">
+                        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+                        <p>“The family activities are fun, and the desserts are delicious.”</p>
+                        <h3>Ryan Lee</h3>
+                    </article>
+                    <article class="review-card">
+                        <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+                        <p>“A nice place to rest, eat, and enjoy a nature-themed cafe visit.”</p>
+                        <h3>Sofia Lim</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq-section" aria-labelledby="faq-title">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <p class="eyebrow">Questions</p>
+                    <h2 id="faq-title">FAQ</h2>
+                </div>
+                <div class="faq-list">
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">What are your opening hours?</button>
+                        <p>We are open daily from 8:00 AM to 8:00 PM.</p>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">Do you have vegetarian options?</button>
+                        <p>Yes. We offer salads, waffles, desserts, smoothies, and selected vegetarian meals.</p>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">Is the cafe family-friendly?</button>
+                        <p>Yes. Red Fox Nature Cafe is designed to be welcoming for families and children.</p>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button" aria-expanded="false">Do you accept reservations?</button>
+                        <p>Yes. You can contact us by phone, email, or the contact form below.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="section-inner two-column">
+                <div>
+                    <p class="eyebrow">Visit us</p>
+                    <h2 id="contact-title">Contact Us</h2>
+                    <div class="contact-card">
+                        <p><strong>Address:</strong> 59 Forest Lane, Singapore 159907</p>
+                        <p><strong>Phone:</strong> +65 9999 9999</p>
+                        <p><strong>Email:</strong> hello@redfoxcafe.com</p>
+                        <p><strong>Opening Hours:</strong> Daily, 8:00 AM - 8:00 PM</p>
+                    </div>
+                    <div class="map-placeholder" role="img" aria-label="Map placeholder for Red Fox Nature Cafe location">
+                        Map Location Placeholder
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+                    <button class="button button-primary" type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <a class="footer-brand" href="#home">
+                    <img src="images/Red_Fox_Logo.png" alt="Red Fox Nature Cafe logo">
+                    <span>Red Fox Nature Cafe</span>
+                </a>
+                <p>A cozy nature-inspired cafe for food, family, and calm moments.</p>
+            </div>
+            <div>
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Social</h2>
+                <p>Instagram | Facebook | TikTok</p>
+                <p>hello@redfoxcafe.com</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Red Fox Nature Cafe. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
